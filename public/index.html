@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>daBase. — jornalismo com dados públicos</title>
+  <meta name="description" content="Jornalismo com dados públicos, mapas interativos, reportagens investigativas e soluções em IA generativa para o cotidiano de trabalho no jornalismo." />
+  <meta property="og:title" content="daBase. — jornalismo com dados públicos" />
+  <meta property="og:description" content="Projetos de jornalismo de dados, mapas jornalísticos interativos e soluções em IA generativa para jornalistas, jornais e veículos independentes." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dabase.com.br/" />
+  <meta property="og:image" content="https://dabase.com.br/assets/logo-dark.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://dabase.com.br/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Poppins (geométrica alinhada à logo) + Source Serif 4 (editorial) + JetBrains Mono (dados) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#conteudo" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+  <!-- ======================================================================
+       Navegação Principal (Pill flutuante — Tema Escuro)
+       ====================================================================== -->
+  <header class="site-nav" id="navbar">
+    <div class="wrap nav-in">
+      <a href="#inicio" class="brand-link" aria-label="daBase. — Início">
+        <img src="assets/logo-dark-trimmed.png" alt="daBase. — jornalismo com dados públicos" class="brand-logo-img" width="124" height="40" />
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-pill">
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#publico">Para quem</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#contato" class="btn btn-primary btn-sm">Falar sobre projeto</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#publico">Para quem</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="#contato" class="btn btn-primary" style="width: 100%;">Falar sobre projeto</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ====================================================================
+         Hero Editorial
+         ==================================================================== -->
+    <section class="hero-id dot-surface" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="br">{</span>
+            <span class="dot-quad" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+            <span>JORNALISMO COM DADOS PÚBLICOS</span>
+            <span class="br">}</span>
+          </span>
+
+          <h1 class="hero-title">
+            <span class="l1">Dados públicos na apuração.</span>
+            <span class="l2">Mapas e IA na redação.</span>
+          </h1>
+
+          <p class="hero-sub">
+            A <strong>daBase.</strong> desenvolve projetos de jornalismo de dados, mapas jornalísticos interativos e soluções em <strong>IA generativa</strong> para o cotidiano de trabalho de jornalistas, jornais e veículos independentes.
+          </p>
+
+          <p class="volt-proof">
+            <span>Portfólio ativo com</span>
+            <code>7</code>
+            <span>projetos, mapas e reportagens publicados.</span>
+            <a href="#portfolio">&gt;&gt; Ver lista completa</a>
+          </p>
+
+          <div class="cta-row">
+            <a href="#portfolio" class="btn btn-primary">Explorar portfólio</a>
+            <a href="#orcamento" class="btn btn-ghost">Consultar orçamento</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Princípios jornalísticos da daBase.">
+          <div class="hero-aside-head">
+            <span class="hero-aside-title">
+              <span class="brand-word"><span class="brand-da">da</span><span class="brand-base">Base</span><span class="brand-dot">.</span></span>
+              <span class="hero-aside-sep" aria-hidden="true">·</span>
+              <span class="hero-aside-subtitle">princípios jornalísticos</span>
+            </span>
+          </div>
+
+          <ul class="hero-principles">
+            <li>
+              <span class="num">01</span>
+              <div>
+                <strong>Uso e reuso de dados públicos</strong>
+                <span>Fluxo de trabalho jornalístico executado com dados de bases oficiais.</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">02</span>
+              <div>
+                <strong>Geojornalismo e mapas jornalísticos</strong>
+                <span>Mapas jornalísticos interativos com dados georreferenciados e painéis editoriais para reportagens.</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">03</span>
+              <div>
+                <strong>IA generativa sob supervisão editorial</strong>
+                <span>Uso de IA sob supervisão humana, através de protocolo de validação. Soluções e automações com IA aplicadas às atividades jornalísticas.</span>
+              </div>
+            </li>
+            <li>
+              <span class="num">04</span>
+              <div>
+                <strong>Transparência</strong>
+                <span>Metodologia vinculada ao resultado do projeto, fontes citadas e produtores nomeados, fortalecendo a transparência do trabalho jornalístico.</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Portfólio — Produtos Criados & Links Diretos para Acesso
+         ==================================================================== -->
+    <section class="section" id="portfolio">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="eyebrow"><span class="br">{</span><span>PORTFÓLIO</span><span class="br">}</span></span>
+            <h2 class="section-title">Projetos <span class="editorial-em">publicados</span> e em operação</h2>
+            <p class="section-lead">
+              Mapas interativos, painéis com microdados públicos, reportagens investigativas na Agência Pública e ferramentas de checagem com IA já desenvolvidas pela nossa equipe.
+            </p>
+          </div>
+
+          <div class="portfolio-filters" role="group" aria-label="Filtrar projetos por categoria">
+            <button type="button" class="filter-pill active" data-filter="all">Todos (7)</button>
+            <button type="button" class="filter-pill" data-filter="webgis">Mapas &amp; WebGIS</button>
+            <button type="button" class="filter-pill" data-filter="investigacao">Reportagens</button>
+            <button type="button" class="filter-pill" data-filter="educacao">Educação</button>
+            <button type="button" class="filter-pill" data-filter="ia">IA no Jornalismo</button>
+          </div>
+        </div>
+
+        <!-- DESTAQUE PRINCIPAL: Monocultura Solar no Nordeste -->
+        <article class="spotlight-case" data-category="webgis investigacao">
+          <div>
+            <div class="case-top">
+              <span class="case-badge">Projeto em Destaque · Geojornalismo</span>
+              <span class="case-year">2026 · Nordeste</span>
+            </div>
+            <h3 class="spotlight-title">Monocultura Solar no Nordeste</h3>
+            <p class="spotlight-desc">
+              Especial multimídia e série de mapas interativos vetorizados no QGIS sobre imagens Sentinel-2 (2025) a partir do SIGA/ANEEL, cruzando complexos fotovoltaicos com Alertas MapBiomas (2026), assentamentos rurais, unidades de conservação e embargos ambientais.
+            </p>
+            <div class="case-metrics" style="margin-bottom: 18px;">
+              <span class="case-metric-chip">ANEEL (SIGA) + Sentinel-2</span>
+              <span class="case-metric-chip">Alertas MapBiomas 2026</span>
+              <span class="case-metric-chip">4 produtos no ar</span>
+            </div>
+            <div class="case-actions">
+              <a href="https://monoculturasolar.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Acessar monoculturasolar.com.br ↗</a>
+              <button type="button" class="link-btn" data-open-modal="case-nordeste-solar">Ver ficha técnica completa</button>
+            </div>
+          </div>
+
+          <div class="spotlight-panel">
+            <span class="spotlight-panel-label">Acesso direto aos produtos publicados</span>
+            <a href="https://monoculturasolar.com.br/" target="_blank" rel="noopener noreferrer" class="spotlight-link-card">
+              <span>Site do Especial — monoculturasolar.com.br</span>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://jornalistadiogenesluna.github.io/monoculturasolar/" target="_blank" rel="noopener noreferrer" class="spotlight-link-card">
+              <span>WebMap Interativo — Monocultura Solar</span>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://jornalistadiogenesluna.github.io/desmatamentoporenergia/" target="_blank" rel="noopener noreferrer" class="spotlight-link-card">
+              <span>Complexos Fotovoltaicos e Desmatamento</span>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://jornalistadiogenesluna.github.io/mapausinasufv/" target="_blank" rel="noopener noreferrer" class="spotlight-link-card">
+              <span>Mapa Interativo de Usinas Solares (UFV)</span>
+              <span class="arrow">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Demais 8 Projetos Reais -->
+        <div class="portfolio-grid">
+
+          <!-- Projeto 2: Atlas das Escolas Rurais no Brasil -->
+          <article class="case-card" data-category="webgis educacao">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">WebGIS Nacional · Censo Escolar</span>
+                <span class="case-year">2016–2025 · Brasil</span>
+              </div>
+              <h3>Atlas Analítico das Escolas Rurais no Brasil (2016–2025)</h3>
+              <p class="case-desc">
+                Aplicação web interativa com cartografia vetorial em 3 níveis (Brasil, estados e municípios) mapeando uma década de escolas rurais inativas a partir dos microdados do Censo Escolar e da malha territorial do IBGE.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">50.960 escolas inativas</span>
+                <span class="case-metric-chip">4.124 municípios</span>
+                <span class="case-metric-chip">5.570 polígonos IBGE</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: Censo Escolar / INEP (2016–2025) · IBGE</span>
+              <div class="case-actions">
+                <a href="https://jornalistadiogenesluna.github.io/escolas_rurais_brasil/" target="_blank" rel="noopener noreferrer" class="case-live-link">Acessar Atlas ao vivo ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-escolas-rurais">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Agência Pública — Big Techs na Educação do Piauí -->
+          <article class="case-card" data-category="investigacao educacao">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">Agência Pública · Reportagem</span>
+                <span class="case-year">2026 · Piauí</span>
+              </div>
+              <h3>Educação vira porta de entrada das Big Techs no Piauí</h3>
+              <p class="case-desc">
+                Apuração de dados e raspagem automatizada do Diário Oficial do Estado do Piauí (2018–2026) para a reportagem publicada na <strong>Agência Pública</strong> sobre contratos de IA, nuvem e licenças educacionais na SEDUC-PI e ETIPI.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">Publicado na Agência Pública</span>
+                <span class="case-metric-chip">Série DOE-PI 2018–2026</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: Diário Oficial do Estado do Piauí · SEDUC-PI / ETIPI</span>
+              <div class="case-actions">
+                <a href="https://apublica.org/2026/09/usem-muito-gemini-educacao-vira-porta-de-entrada-das-big-techs-no-piaui/" target="_blank" rel="noopener noreferrer" class="case-live-link">Ler na Agência Pública ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-doe-pi">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 4: Mapeamento da Educação Rural no Cariri (2016–2025) -->
+          <article class="case-card" data-category="educacao webgis">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">Mapeamento Regional · Cariri (CE)</span>
+                <span class="case-year">2016–2025 · Ceará</span>
+              </div>
+              <h3>Mapeamento da Educação Rural no Cariri (2016–2025)</h3>
+              <p class="case-desc">
+                Painel interativo e mapeamento da educação rural na região do Cariri cearense ao longo de uma década (2016–2025), estruturado a partir dos microdados do Censo Escolar e da malha territorial do IBGE.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">Série 2016–2025</span>
+                <span class="case-metric-chip">Educação rural · Cariri</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: Censo Escolar / INEP (2016–2025) · IBGE</span>
+              <div class="case-actions">
+                <a href="https://jornalistadiogenesluna.github.io/censo_escolas_cariri/" target="_blank" rel="noopener noreferrer" class="case-live-link">Acessar painel ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-cariri-dados">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 5: Web Story Chapada do Araripe -->
+          <article class="case-card" data-category="webgis investigacao">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">Web Story · Ambiental</span>
+                <span class="case-year">Chapada do Araripe · CE</span>
+              </div>
+              <h3>Web Story · Desmatamento na Chapada do Araripe</h3>
+              <p class="case-desc">
+                Narrativa visual interativa em formato Web Story reunindo dados de desmatamento e acompanhamento territorial na Chapada do Araripe, estruturada para leitura ágil em celulares e navegadores.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">Web Story interativa</span>
+                <span class="case-metric-chip">Monitoramento ambiental</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: Bases Públicas Ambientais · Chapada do Araripe</span>
+              <div class="case-actions">
+                <a href="https://jornalistadiogenesluna.github.io/chapadadesmatada/" target="_blank" rel="noopener noreferrer" class="case-live-link">Abrir Web Story ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-chapada-araripe">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 6: Agência Pública — Maranhão Educação & Supersalários -->
+          <article class="case-card" data-category="investigacao educacao">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">Agência Pública · Reportagem</span>
+                <span class="case-year">2024 · Maranhão</span>
+              </div>
+              <h3>Escola irregular e supersalários na educação no interior do Maranhão</h3>
+              <p class="case-desc">
+                Reportagem investigativa publicada na <strong>Agência Pública</strong> cruzando registros educacionais, folhas de pagamento municipais, repasses do FUNDEB e portais de transparência para revelar irregularidades e distorções salariais.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">Publicado na Agência Pública</span>
+                <span class="case-metric-chip">Folha &amp; FUNDEB</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: Portais de Transparência · INEP · FUNDEB</span>
+              <div class="case-actions">
+                <a href="https://apublica.org/2024/08/no-interior-do-maranhao-denuncia-de-escola-irregular-e-supersalarios-na-educacao/" target="_blank" rel="noopener noreferrer" class="case-live-link">Ler na Agência Pública ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-maranhao-educacao">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 7: Verifica daBase (checaDaBase) -->
+          <article class="case-card" data-category="ia investigacao">
+            <div>
+              <div class="case-top">
+                <span class="case-badge">IA Generativa · Checagem</span>
+                <span class="case-year">2026 · Nacional</span>
+              </div>
+              <h3>Verifica daBase (checaDaBase) — Checagem em Bancos Oficiais</h3>
+              <p class="case-desc">
+                Aplicação de verificação jornalística ancorada estritamente em fontes primárias do Estado brasileiro, conectando bases públicas oficiais com supervisão humana editorial (FENAJ) e auditoria rastreável.
+              </p>
+              <div class="case-metrics">
+                <span class="case-metric-chip">Fontes primárias oficiais</span>
+                <span class="case-metric-chip">Supervisão humana FENAJ</span>
+              </div>
+            </div>
+            <div class="case-foot">
+              <span class="case-source">Fontes: BCB · IBGE · CGU · Siconfi · PNCP · TSE · INEP</span>
+              <div class="case-actions">
+                <a href="https://jornalistadiogenesluna.github.io/verificadordabase/" target="_blank" rel="noopener noreferrer" class="case-live-link">Acessar Verifica daBase ↗</a>
+                <button type="button" class="link-btn" data-open-modal="case-verificadabase">Ficha técnica</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Para Quem Trabalhamos & Compromissos Editoriais
+         ==================================================================== -->
+    <section class="section section-navy dot-surface" id="publico">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="eyebrow"><span class="br">{</span><span>PARA QUEM</span><span class="br">}</span></span>
+            <h2 class="section-title">Tecnologia e dados a serviço do <span class="editorial-em">bom jornalismo</span></h2>
+            <p class="section-lead">
+              Trabalhamos junto a profissionais, redações e iniciativas que precisam transformar grandes bases públicas em reportagens claras e incorporar a IA generativa de forma prática no cotidiano jornalístico.
+            </p>
+          </div>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <span class="audience-tag">01 · Profissionais</span>
+            <h3>Jornalistas</h3>
+            <p>
+              Apoio direto para repórteres, editores e freelancers em apurações com bases públicas, cruzamento de microdados, criação de mapas e construção de fluxos de IA generativa para o dia a dia de apuração.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-tag">02 · Redações</span>
+            <h3>Jornais</h3>
+            <p>
+              Desenvolvimento de especiais de dados, dossiês investigativos, mapas e painéis interativos prontos para incorporação nas matérias, além de ferramentas de IA generativa adaptadas à rotina editorial.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-tag">03 · Mídia Independente</span>
+            <h3>Veículos independentes</h3>
+            <p>
+              Projetos de jornalismo de dados, monitoramento de diários oficiais, cartografia digital e automações sob medida que multiplicam o alcance investigativo de equipes enxutas.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <span class="audience-tag">04 · Projetos sob demanda</span>
+            <h3>Quem precisa de jornalismo de dados e IA</h3>
+            <p>
+              Todas as pessoas, coletivos e projetos editoriais que precisem de uma solução em jornalismo de dados públicos, visualização cartográfica ou IA generativa aplicada ao trabalho no jornalismo.
+            </p>
+          </article>
+        </div>
+
+        <div class="ethics-strip">
+          <div class="ethics-item">
+            <strong>Transparência nas fontes</strong>
+            <p>Cada número e cada camada de mapa entregue traz rastreabilidade direta até a base pública oficial de origem.</p>
+          </div>
+          <div class="ethics-item">
+            <strong>Ética no uso de IA</strong>
+            <p>A inteligência artificial atua como ferramenta de apoio à leitura, triagem e organização — sempre sob decisão e revisão humana.</p>
+          </div>
+          <div class="ethics-item">
+            <strong>Compromisso com o jornalismo independente</strong>
+            <p>Foco especial em fortalecer apurações locais, regionais e nacionais com recursos abertos e leitura acessível.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Serviços — O Que Fazemos
+         ==================================================================== -->
+    <section class="section" id="servicos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="eyebrow"><span class="br">{</span><span>SERVIÇOS</span><span class="br">}</span></span>
+            <h2 class="section-title">Como podemos ajudar no seu <span class="editorial-em">próximo projeto</span></h2>
+            <p class="section-lead">
+              Da apuração bruta em diários oficiais e microdados à entrega de mapas interativos e soluções em IA generativa prontas para a rotina da redação.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">Jornalismo de Dados · WebGIS</span>
+              <h3>Painéis Interativos e WebGIS com Dados Públicos</h3>
+              <p class="service-desc">
+                Extração, limpeza e organização de bases oficiais combinadas ao desenvolvimento de painéis web responsivos e leves, prontos para publicação ou incorporação direta em reportagens.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">Projeto pontual</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Painéis Interativos e WebGIS com Dados Públicos">Solicitar proposta</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">Apuração Investigativa</span>
+              <h3>Apuração para Reportagens Especiais e Dossiês de Dados</h3>
+              <p class="service-desc">
+                Investigação quantitativa sob encomenda em microdados e diários oficiais, entrega de bases tratadas e auditáveis, visualizações interativas e suporte editorial para a reportagem.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">Sob encomenda</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Apuração para Reportagens Especiais e Dossiês de Dados">Solicitar proposta</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">Geojornalismo · Cartografia</span>
+              <h3>Mapas Jornalísticos, Dados Geográficos e Georreferenciamento</h3>
+              <p class="service-desc">
+                Produção cartográfica em QGIS, vetorização sobre imagens de satélite (como Sentinel-2), cruzamento territorial com bases ambientais e malhas do IBGE e entrega em WebMaps interativos.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">Cartografia digital</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Mapas Jornalísticos, Dados Geográficos e Georreferenciamento">Solicitar proposta</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">IA Aplicada à Rotina Editorial</span>
+              <h3>Soluções em IA Generativa para o Cotidiano do Jornalismo</h3>
+              <p class="service-desc">
+                Ferramentas e fluxos com IA generativa para leitura de diários oficiais, checagem ancorada em bases públicas oficiais, organização de acervos e apoio prático à rotina de jornalistas e redações.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">Solução sob medida</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Soluções em IA Generativa para o Cotidiano do Jornalismo">Solicitar proposta</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">Acompanhamento Contínuo</span>
+              <h3>Monitoramento de Dados Públicos e Manutenção de Bases</h3>
+              <p class="service-desc">
+                Atualização recorrente de bancos de dados, acompanhamento contínuo de indicadores públicos, licitações e séries setoriais, além da manutenção técnica de painéis em produção.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">Recorrente (MRR)</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Monitoramento de Dados Públicos e Manutenção de Bases">Solicitar proposta</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-kicker">Formação &amp; Transparência</span>
+              <h3>Workshops Práticos e Consultoria em Dados Abertos (LAI)</h3>
+              <p class="service-desc">
+                Treinamentos práticos em jornalismo de dados, Lei de Acesso à Informação, QGIS, SQL e uso responsável de IA generativa no jornalismo, além de diagnósticos de transparência e dados abertos.
+              </p>
+            </div>
+            <div class="service-foot">
+              <span class="service-note">In-company ou consultoria</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-select-service="Workshops Práticos e Consultoria em Dados Abertos (LAI)">Solicitar proposta</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Orçamento — Tabela de Valores de Referência
+         ==================================================================== -->
+    <section class="section section-navy dot-surface" id="orcamento">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="eyebrow"><span class="br">{</span><span>ORÇAMENTO</span><span class="br">}</span></span>
+            <h2 class="section-title">Tabela de <span class="editorial-em">valores de referência</span></h2>
+            <p class="section-lead">
+              Selecione um ou mais serviços abaixo para calcular uma estimativa inicial de investimento e horas, e levar a seleção direto para a conversa.
+            </p>
+          </div>
+        </div>
+
+        <div class="budget-table-wrap" tabindex="0" role="region" aria-labelledby="budget-table-caption">
+          <table class="budget-table">
+            <caption id="budget-table-caption" class="visually-hidden">Tabela de valores de referência e horas estimadas por serviço da daBase.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Serviço</th>
+                <th scope="col">Modalidade</th>
+                <th scope="col">Horas Estimadas</th>
+                <th scope="col">Valor de Referência</th>
+                <th scope="col" style="text-align: right;">Orçamento</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-budget-id="webgis" data-name="Painel Interativo / WebGIS de Dados Públicos" data-price="6000" data-hours="40" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Painel Interativo / WebGIS de Dados Públicos</th>
+                <td><span class="budget-type-badge">Projeto Pontual</span></td>
+                <td class="budget-hours">40h</td>
+                <td class="budget-price">R$ 6.000,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="dossie" data-name="Apuração de dados para Reportagem Especial / Dossiê de Dados (Encomenda)" data-price="5000" data-hours="25" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Apuração de dados para Reportagem Especial / Dossiê de Dados (Encomenda)</th>
+                <td><span class="budget-type-badge">Projeto Pontual</span></td>
+                <td class="budget-hours">25h</td>
+                <td class="budget-price">R$ 5.000,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="mrr" data-name="Monitoramento Mensal de Dados Públicos (Retainer)" data-price="2000" data-hours="12" data-billing="mensal">
+                <th scope="row" class="budget-service-name">Monitoramento Mensal de Dados Públicos (Retainer)</th>
+                <td><span class="budget-type-badge mrr">Recorrente (MRR)</span></td>
+                <td class="budget-hours">12h / mês</td>
+                <td class="budget-price">R$ 2.000,00 <small>/mês</small></td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="lai" data-name="Consultoria de Transparência / Dados Abertos (LAI)" data-price="3200" data-hours="20" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Consultoria de Transparência / Dados Abertos (LAI)</th>
+                <td><span class="budget-type-badge">Projeto Pontual</span></td>
+                <td class="budget-hours">20h</td>
+                <td class="budget-price">R$ 3.200,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="manutencao" data-name="Atualização de banco de dados e manutenção do sistema" data-price="2000" data-hours="20" data-billing="mensal">
+                <th scope="row" class="budget-service-name">Atualização de banco de dados e manutenção do sistema</th>
+                <td><span class="budget-type-badge mrr">Recorrente (MRR)</span></td>
+                <td class="budget-hours">20h / mês</td>
+                <td class="budget-price">R$ 2.000,00 <small>/mês</small></td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="workshop" data-name="Workshop / Treinamento In-Company (8h)" data-price="2500" data-hours="12" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Workshop / Treinamento In-Company (8h)</th>
+                <td><span class="budget-type-badge edu">Educação / Corporativo</span></td>
+                <td class="budget-hours">12h</td>
+                <td class="budget-price">R$ 2.500,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="ia-jornalismo" data-name="Soluções em IA Generativa para o Jornalismo" data-price="6000" data-hours="60" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Soluções em IA Generativa para o Jornalismo</th>
+                <td><span class="budget-type-badge">Projeto Pontual</span></td>
+                <td class="budget-hours">60h</td>
+                <td class="budget-price">R$ 6.000,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+              <tr data-budget-id="mapa-geo" data-name="Mapa Jornalístico / Dados Geográficos / Georreferenciamento" data-price="7000" data-hours="60" data-billing="pontual">
+                <th scope="row" class="budget-service-name">Mapa Jornalístico / Dados Geográficos / Georreferenciamento</th>
+                <td><span class="budget-type-badge">Projeto Pontual</span></td>
+                <td class="budget-hours">60h</td>
+                <td class="budget-price">R$ 7.000,00</td>
+                <td style="text-align: right;"><button type="button" class="budget-select-btn" aria-pressed="false">+ Selecionar</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="budget-summary-bar" aria-live="polite">
+          <div class="budget-summary-info">
+            <h4 id="budget-summary-title">Monte sua estimativa de orçamento</h4>
+            <p id="budget-summary-desc">Selecione os serviços desejados na tabela acima para calcular o valor de referência e a carga horária estimada.</p>
+          </div>
+          <div class="budget-summary-right">
+            <div class="budget-total-box">
+              <span class="budget-total-label" id="budget-hours-label">Estimativa selecionada</span>
+              <span class="budget-total-val" id="budget-total-val">R$ 0,00</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="budget-apply-btn">Solicitar orçamento</button>
+          </div>
+        </div>
+
+        <p class="budget-disclaimer">
+          * Valores de referência sujeitos a ajuste conforme volume de bases, grau de personalização e escopo fechado na proposta comercial.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Contato
+         ==================================================================== -->
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="eyebrow"><span class="br">{</span><span>CONTATO</span><span class="br">}</span></span>
+            <h2 class="section-title">Vamos conversar sobre o seu <span class="editorial-em">projeto</span></h2>
+            <p class="section-lead">
+              Conte a pauta, as bases públicas, o mapa ou a solução em IA generativa que você precisa construir para o cotidiano do seu trabalho jornalístico.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-meta">
+            <div class="contact-meta-item">
+              <span>E-mail</span>
+              <a href="mailto:contato@dabase.com.br">contato@dabase.com.br</a>
+            </div>
+            <div class="contact-meta-item">
+              <span>Repositórios abertos no GitHub</span>
+              <a href="https://github.com/jornalistadiogenesluna" target="_blank" rel="noopener noreferrer">github.com/jornalistadiogenesluna ↗</a>
+            </div>
+            <div class="contact-meta-item">
+              <span>Atuação</span>
+              <strong>Juazeiro do Norte / Cariri (CE) · Projetos em todo o Brasil</strong>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="c-name">Seu nome *</label>
+                <input type="text" id="c-name" name="name" autocomplete="name" placeholder="Seu nome" required aria-invalid="false" data-error="c-name-error" />
+                <div id="c-name-error" class="field-error">Erro: informe seu nome.</div>
+              </div>
+
+              <div class="form-field">
+                <label for="c-email">E-mail *</label>
+                <input type="email" id="c-email" name="email" autocomplete="email" placeholder="voce@veiculo.com.br" required aria-invalid="false" data-error="c-email-error" />
+                <div id="c-email-error" class="field-error">Erro: informe um e-mail no formato voce@veiculo.com.br.</div>
+              </div>
+
+              <div class="form-field">
+                <label for="c-org">Veículo, projeto ou atuação</label>
+                <input type="text" id="c-org" name="org" autocomplete="organization" placeholder="Jornal, veículo independente, freelancer..." aria-invalid="false" />
+              </div>
+
+              <div class="form-field">
+                <label for="c-service">Tipo de demanda</label>
+                <select id="c-service" name="service">
+                  <option value="Painéis Interativos e WebGIS com Dados Públicos">Painéis Interativos e WebGIS com Dados Públicos</option>
+                  <option value="Apuração para Reportagens Especiais e Dossiês de Dados">Apuração para Reportagens Especiais e Dossiês de Dados</option>
+                  <option value="Mapas Jornalísticos, Dados Geográficos e Georreferenciamento">Mapas Jornalísticos, Dados Geográficos e Georreferenciamento</option>
+                  <option value="Soluções em IA Generativa para o Cotidiano do Jornalismo">Soluções em IA Generativa para o Cotidiano do Jornalismo</option>
+                  <option value="Monitoramento de Dados Públicos e Manutenção de Bases">Monitoramento de Dados Públicos e Manutenção de Bases</option>
+                  <option value="Workshops Práticos e Consultoria em Dados Abertos (LAI)">Workshops Práticos e Consultoria em Dados Abertos (LAI)</option>
+                  <option value="Outro projeto de jornalismo de dados ou IA">Outro projeto de jornalismo de dados ou IA</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="c-message">Detalhes do projeto *</label>
+                <textarea id="c-message" name="message" rows="4" placeholder="Descreva a pauta, as bases de interesse, o formato desejado ou o fluxo de IA que você precisa resolver." required aria-invalid="false" data-error="c-message-error"></textarea>
+                <div id="c-message-error" class="field-error">Erro: descreva brevemente o projeto ou demanda.</div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar por e-mail</button>
+              <button type="button" class="btn btn-ghost" id="copy-brief-btn">Copiar mensagem</button>
+            </div>
+
+            <div class="brief-result" id="brief-result" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       Rodapé
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-dark-trimmed.png" alt="daBase. — jornalismo com dados públicos" class="footer-logo" width="136" height="44" loading="lazy" />
+          <p class="footer-bio">
+            Jornalismo com dados públicos, mapas interativos e soluções em IA generativa para o cotidiano de trabalho no jornalismo.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navegação</div>
+          <ul class="footer-links">
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#publico">Para quem</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#orcamento">Orçamento</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Projetos no ar</div>
+          <ul class="footer-links">
+            <li><a href="https://monoculturasolar.com.br/" target="_blank" rel="noopener noreferrer">Monocultura Solar ↗</a></li>
+            <li><a href="https://jornalistadiogenesluna.github.io/escolas_rurais_brasil/" target="_blank" rel="noopener noreferrer">Atlas Escolas Rurais ↗</a></li>
+            <li><a href="https://jornalistadiogenesluna.github.io/censo_escolas_cariri/" target="_blank" rel="noopener noreferrer">Educação Rural no Cariri ↗</a></li>
+            <li><a href="https://jornalistadiogenesluna.github.io/verificadordabase/" target="_blank" rel="noopener noreferrer">Verifica daBase ↗</a></li>
+            <li><a href="https://github.com/jornalistadiogenesluna" target="_blank" rel="noopener noreferrer">GitHub · Projetos Abertos ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 daBase. — jornalismo com dados públicos.</span>
+        <span>Juazeiro do Norte / Cariri — CE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Modal Nativo (<dialog>) — Ficha Técnica dos Projetos
+       ====================================================================== -->
+  <dialog id="info-modal" class="case-dialog" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <h1 id="modal-title">Ficha Técnica</h1>
+      <form method="dialog">
+        <button type="submit" class="modal-close" autofocus aria-label="Fechar janela">&times;</button>
+      </form>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
+
+</body>
+</html>
