@@ -1303,9 +1303,8 @@ h1, h2, h3, h4 {
    ========================================================================== */
 .contact-grid {
   display: grid;
-  grid-template-columns: 0.82fr 1.18fr;
-  gap: 40px;
-  align-items: start;
+  grid-template-columns: 1fr;
+  max-width: 780px;
 }
 
 .contact-meta {
