@@ -190,22 +190,6 @@ function initBudgetTable() {
    4. Modais — Fichas Técnicas dos Projetos do Portfólio
    -------------------------------------------------------------------------- */
 const MODAL_CONTENT = {
-  'case-escolas-rurais': {
-    title: 'Ficha Técnica · Atlas Analítico das Escolas Rurais no Brasil (2016–2025)',
-    html: `
-      <h4>Escopo &amp; Resultado Editorial</h4>
-      <p>Painel interativo e Web App estático mapeando <strong>50.960 escolas rurais únicas inativas</strong> em <strong>4.124 municípios brasileiros</strong> ao longo de uma década (2016–2025).</p>
-      <h4>Estrutura Cartográfica e Base de Dados</h4>
-      <p>Construído sobre banco SQLite imutável (<em>FONT_OF_TRUTH</em>), com auditoria de integridade SHA-256 e cartografia vetorial interativa em 3 níveis (Brasil → Estados → Municípios) cobrindo os <strong>5.570 polígonos da malha do IBGE</strong> sem dependência de servidores pagos.</p>
-      <h4>Fontes &amp; Acesso</h4>
-      <p><strong>Fontes:</strong> Microdados do Censo Escolar / INEP (2016–2025) e Malha Territorial IBGE.<br>
-      <strong>No ar:</strong> <a href="https://jornalistadiogenesluna.github.io/escolas_rurais_brasil/" target="_blank" rel="noopener noreferrer">jornalistadiogenesluna.github.io/escolas_rurais_brasil/</a></p>
-      <div class="modal-cta-row">
-        <a href="https://jornalistadiogenesluna.github.io/escolas_rurais_brasil/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Acessar Atlas ao vivo ↗</a>
-        <button type="button" class="btn btn-ghost btn-sm" data-request-similar="Painéis Interativos e WebGIS com Dados Públicos">Conversar sobre projeto semelhante</button>
-      </div>
-    `
-  },
   'case-nordeste-solar': {
     title: 'Ficha Técnica · Monocultura Solar no Nordeste',
     html: `
