@@ -190,11 +190,25 @@ h1, h2, h3, h4 {
   paint-order: stroke fill;
 }
 
-.brand-inline-logo {
-  display: inline-block;
-  height: 0.85em;
-  width: auto;
-  vertical-align: -0.04em;
+.brand-word {
+  font-family: var(--font-dot);
+  font-size: 1em;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  display: inline;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.8px currentColor;
+  paint-order: stroke fill;
+}
+
+.brand-word .brand-da,
+.brand-word .brand-dot {
+  color: var(--orange-500);
+}
+
+.brand-word .brand-base {
+  color: var(--text-pure);
 }
 
 .editorial-em {
@@ -431,8 +445,8 @@ h1, h2, h3, h4 {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 48px;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 44px;
   align-items: center;
 }
 
@@ -823,7 +837,7 @@ h1, h2, h3, h4 {
   padding: 36px;
   margin-bottom: 24px;
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: 0.95fr 1.05fr;
   gap: 34px;
   align-items: center;
   transition: border-color 0.2s var(--ease);
