@@ -47,7 +47,7 @@ function initNavigation() {
    -------------------------------------------------------------------------- */
 function initPortfolioFilters() {
   const pills = document.querySelectorAll('.filter-pill');
-  const cards = document.querySelectorAll('.spotlight-case, .case-card');
+  const cards = document.querySelectorAll('.spotlight-case, .case-card, .case-embed-card');
   if (!pills.length) return;
 
   pills.forEach((pill) => {

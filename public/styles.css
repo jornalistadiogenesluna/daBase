@@ -969,6 +969,52 @@ h1, h2, h3, h4 {
   display: none;
 }
 
+/* Card Embed de 2 colunas no Portfólio (Verifica daBase) */
+.case-embed-card {
+  grid-column: 1 / -1;
+  background: var(--bg-raise);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.case-embed-card.hidden {
+  display: none;
+}
+
+.case-embed-head {
+  padding: 22px 26px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--bg-sunk);
+}
+
+.case-embed-head h3 {
+  font-size: 1.24rem;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.case-embed-frame {
+  width: 100%;
+  height: 620px;
+  border: 0;
+  display: block;
+  background: #060D1A;
+}
+
+@media (max-width: 640px) {
+  .case-embed-frame {
+    height: 520px;
+  }
+}
+
 .case-top {
   display: flex;
   align-items: center;
