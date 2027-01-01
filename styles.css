@@ -186,22 +186,15 @@ h1, h2, h3, h4 {
   font-family: var(--font-dot);
   font-weight: 400;
   letter-spacing: 0.02em;
+  -webkit-text-stroke: 0.85px currentColor;
+  paint-order: stroke fill;
 }
 
-.brand-word {
-  font-family: var(--font-dot);
-  font-weight: 400;
-  letter-spacing: 0.03em;
+.brand-inline-logo {
   display: inline-block;
-}
-
-.brand-word .brand-da,
-.brand-word .brand-dot {
-  color: var(--orange-500);
-}
-
-.brand-word .brand-base {
-  color: var(--text-pure);
+  height: 1.05em;
+  width: auto;
+  vertical-align: -0.13em;
 }
 
 .editorial-em {
@@ -508,6 +501,125 @@ h1, h2, h3, h4 {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+/* Imagem clicável do Mapa Nordeste Solar no Hero */
+.hero-map-card {
+  display: block;
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--orange-500);
+  background: var(--bg-raise);
+  box-shadow: 0 24px 54px rgba(3, 10, 22, 0.45);
+  aspect-ratio: 16 / 10;
+  transition: transform 0.22s var(--ease), border-color 0.22s ease;
+}
+
+.hero-map-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--orange-400);
+}
+
+.hero-map-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease);
+}
+
+.hero-map-card:hover img {
+  transform: scale(1.03);
+}
+
+.hero-map-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 14px 18px;
+  background: linear-gradient(180deg, rgba(9, 21, 38, 0) 0%, rgba(9, 21, 38, 0.92) 55%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-pure);
+}
+
+.hero-map-caption .cta-badge {
+  color: var(--mint);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Faixa de Princípios Jornalísticos abaixo do Hero */
+.section-principles {
+  padding: 56px 0;
+  background: var(--bg-navy);
+  border-top: 1px solid var(--line);
+}
+
+.principles-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.principles-grid li {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.principles-grid .num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--orange-400);
+  background: var(--orange-wash);
+  border: 1px solid var(--orange-line);
+  border-radius: 6px;
+  width: 30px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.principles-grid strong {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-pure);
+  line-height: 1.3;
+}
+
+.principles-grid span {
+  font-size: 0.83rem;
+  font-weight: 300;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+  .principles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Cartão Editorial Lateral (Princípios Jornalísticos da daBase.) */
